@@ -6,12 +6,16 @@ ratings are** versus the crowd.
 
 ## Features
 
-- 🎬 **Browse & search** films with posters (OMDb).
-- 📊 **Aggregated scores** — IMDb, Rotten Tomatoes, and Metacritic in one view.
-- 📥 **Letterboxd import** — Letterboxd has no public API, so you upload your CSV
+- **Browse & search** films with posters (OMDb).
+- **Aggregated scores** — IMDb, Rotten Tomatoes, and Metacritic in one view.
+- **Letterboxd import** — Letterboxd has no public API, so you upload your CSV
   export; the app parses your ratings, reviews, and diary.
-- 🥊 **Compare view** — your star rating plotted against the public consensus,
+- **Compare view** — your star rating plotted against the public consensus,
   with a signed "points vs the crowd" delta and a verdict.
+
+## Production Link
+**If you do not want to set up:**
+review-critique.vercel.app
 
 ## Setup
 
